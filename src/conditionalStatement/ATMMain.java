@@ -7,7 +7,6 @@ public class ATMMain {
 	public static void main(String[] args) {
 
 		Account gauravAccount = new Account();
-
 		Scanner sc = new Scanner(System.in);
 
 		gauravAccount.balanceAmount = 7850.45;
